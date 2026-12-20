@@ -85,4 +85,4 @@ python tests/test_relay.py
 
 ## License
 
-MIT © 2026 Z2549
+[MITNC-1.0](LICENSE) © 2026 Z2549
